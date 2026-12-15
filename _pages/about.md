@@ -25,6 +25,12 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+<style>
+  .profile { width: 45%; float: none !important; margin: 0 auto 1rem; }
+  @media (min-width: 576px) {
+    .profile { width: 20%; float: right !important; margin: 0 0 1rem 1.5rem; }
+  }
+</style>
 
 Toto Edrinal Sebayang is a Project Manager at Bank Indonesia, where he has worked since 2023, and a faculty member in the International Business Management program at BINUS University, where he has taught since 2015 and serves as Subject Content Specialist for International Business subjects.
 

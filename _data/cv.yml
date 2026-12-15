@@ -1,5 +1,5 @@
 cv:
-  name: Dr. Toto Edrinal Sebayang,MBA,MH,PMP,CSM,CSPO
+  name: Dr. Toto Edrinal Sebayang, MBA, MH, PMP, CSM, CSPO
   location: Jakarta, Indonesia
   email: tedrinalsebayang@gmail.com
   website: https://t-edrinalsebayang.github.io
@@ -70,56 +70,58 @@ cv:
 
     Education:
       - institution: IPB University, School of Business
-        area: Management and Business
-        degree: Doctor
+        area: Business and Management
+        degree: Doctor of Business and Management
         location: Bogor, Indonesia
         start_date: 2018
         end_date: 2024
         highlights:
-          - "Dissertation: Mobile Banking Adoption Strategy Model in the Indonesian Digital Banking Industry."
+          - Dissertation: Mobile Banking Adoption Strategy Model in the Indonesian Digital Banking Industry.
+          - Graduated with honors.
 
       - institution: Cambridge Judge Business School
         area: Emerging Banking Leaders Program
-        degree: Executive
+        degree: Executive Education
         location: Cambridge, United Kingdom
         start_date: 2018
         end_date: 2018
 
       - institution: Universitas Pelita Harapan
         area: Business Law
-        degree: M.H.
+        degree: Master in Law
         location: Tangerang, Indonesia
         start_date: 2016
         end_date: 2018
 
       - institution: Prasetiya Mulya University
         area: Business Administration (Finance)
-        degree: MBA
+        degree: Master in Business Administration
         location: Jakarta, Indonesia
         start_date: 2009
         end_date: 2011
         highlights:
-          - One of the 5 Most Outstanding Students (2011); Dean's List.
+          -  Most Outstanding Students (2011)
+          -  Awarded Deans List
 
       - institution: BINUS University
         area: Information Technology
-        degree: S.Kom
+        degree: Bachelor in Computer Science
         location: Jakarta, Indonesia
         start_date: 2002
         end_date: 2006
 
     Honors:
-      - bullet: CIMB Emerald Award 2017, best middle manager in ASEAN from Indonesia, CIMB Bank Malaysia.
+      - bullet: CIMB Emerald Award 2017, Best middle manager in ASEAN from Indonesia, CIMB Bank Malaysia.
       - bullet: Nominee, Best Teaching and Best Lecturer Award, BINUS University (2018, 2019, 2020).
       - bullet: Microsoft Master Trainer (2019), Microsoft Indonesia and BINUS University.
-      - bullet: One of the 5 Most Outstanding Students, Prasetiya Mulya University (2011).
+      - bullet: 5 Most Outstanding Students, Prasetiya Mulya University (2011).
 
     Certifications:
-      - bullet: Project Management Professional (PMP).
-      - bullet: Certified Scrum Product Owner (CSPO).
+      - bullet: Project Management Professional (PMP), 2021
+      - bullet: Certified Scrum Product Owner (CSPO), 2019
       - bullet: Certified ScrumMaster (CSM), 2018.
       - bullet: Certified IT Architect Foundation (CITA-F), 2016.
-      - bullet: Certified Lecturer (Serdos), 2019.
+      - bullet: Certified Lecturer, 2019.
       - bullet: Indonesia Certificate in Banking Risk and Regulation (BSMR), Level 3.
 
     Teaching:

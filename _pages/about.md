@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Project Manager, <a href='https://www.bi.go.id/en/'>Bank Indonesia</a> · Faculty Member, <a href='https://binus.ac.id/'>BINUS University</a>. Jakarta, Indonesia.
+subtitle: Project Manager, <a href='https://www.bi.go.id/en/'>Bank Indonesia</a> · Research Fellow, <a href='https://www.monash.edu/indonesia/'>Monash Data and Democracy Research Hub</a>. Jakarta, Indonesia.
 
 profile:
   align: right

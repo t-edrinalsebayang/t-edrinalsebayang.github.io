@@ -2,16 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Project Manager, <a href='https://www.bi.go.id/en/'>Bank Indonesia</a> · Faculty Member, <a href='https://binus.ac.id/'>BINUS University</a>. Jakarta, Indonesia.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Dr. Toto Edrinal Sebayang</p>
+    <p>S.Kom, MBA, MH, PMP, CSM, CSPO</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +21,17 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Toto Edrinal Sebayang is a Project Manager at Bank Indonesia, where he has worked since 2023, and a faculty member in the International Business Management program at BINUS University, where he has taught since 2015 and serves as Subject Content Specialist for International Business subjects.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+His research looks at how people in Indonesia adopt digital financial services: mobile banking and digital banks, e-wallets and PayLater, and the strategies banks can use to drive adoption. His work combines structural equation modeling (PLS-SEM) with multi-criteria decision methods such as the Analytic Hierarchy Process (AHP). His recent co-authored conference papers also cover AI in MSME digital marketing, live commerce and co-branding.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+He has more than 15 years of experience in banking technology. He held IT development, system analysis and project management roles at Lippo Bank and CIMB Niaga, where he was Assistant Vice President and Digital Banking Test Management Head. He then led IT quality assurance and operations at Bank National Nobu, and was Senior Project Manager at Yokke! (PT Mitra Transaksi Indonesia), a fintech subsidiary of Bank Mandiri.
+
+He holds a Doctor of Management and Business from the IPB University School of Business, with a dissertation on a mobile banking adoption strategy model for the Indonesian digital banking industry. He also holds a master's degree in business law (M.H.) from Universitas Pelita Harapan, an MBA in finance from Prasetiya Mulya University and a bachelor's degree in computer science (S.Kom) from BINUS University. In 2018 he attended the Emerging Banking Leaders Program at Cambridge Judge Business School.
+
+He received the 2017 CIMB Emerald Award from CIMB Bank Malaysia, recognizing him as Indonesia's best middle manager in ASEAN, and was nominated for BINUS University's Best Teaching and Best Lecturer awards in 2018, 2019 and 2020.

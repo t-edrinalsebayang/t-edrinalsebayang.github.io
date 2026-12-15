@@ -1,189 +1,171 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Toto Edrinal Sebayang
+  location: Jakarta, Indonesia
+  email: h.toto.sebayang@binus.ac.id
+  website: https://t-edrinalsebayang.github.io
   social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: toto-edrinal-sebayang
+    - network: Google Scholar
+      username: oo2TwgwAAAAJ
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Bank Indonesia
+        position: Project Manager, Digital Innovation and Development Department
+        location: Jakarta, Indonesia
+        start_date: 2023-03
+        end_date: present
+
+      - company: BINUS University, BINUS Business School
+        position: Faculty Member, International Business Management; Subject Content Specialist, International Business
+        location: Jakarta, Indonesia
+        start_date: 2015-02
+        end_date: present
+
+      - company: Yokke! (PT Mitra Transaksi Indonesia), a Bank Mandiri subsidiary
+        position: Senior Project Manager
+        location: Jakarta, Indonesia
+        start_date: 2022-01
+        end_date: 2023-03
+
+      - company: PT Bank National Nobu Tbk
+        position: IT Operations and Quality Assurance Head
+        location: Jakarta, Indonesia
+        start_date: 2021-05
+        end_date: 2021-09
+
+      - company: PT Bank National Nobu Tbk
+        position: IT Quality Assurance Head
+        location: Jakarta, Indonesia
+        start_date: 2020-08
+        end_date: 2021-05
+
+      - company: PT Bank CIMB Niaga Tbk
+        position: Assistant Vice President, Digital Banking Test Management Head
+        location: Jakarta, Indonesia
+        start_date: 2014-12
+        end_date: 2020-02
         highlights:
-          - Relativity
-          - Description 2.
+          - Winner, CIMB Emerald Award 2017 (Indonesia's best middle manager in ASEAN, CIMB Bank Malaysia).
+          - IT trainer at CIMB IT Academy on the system development life cycle and quality assurance.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: PT Bank CIMB Niaga Tbk
+        position: Manager / Senior Manager, IT Development Project Manager
+        location: Jakarta, Indonesia
+        start_date: 2014-04
+        end_date: 2014-12
+
+      - company: PT Bank CIMB Niaga Tbk
+        position: Assistant Manager / Senior Assistant Manager, IT System Analyst
+        location: Jakarta, Indonesia
+        start_date: 2009-03
+        end_date: 2013-04
+
+      - company: PT United Technologies
+        position: Management Trainee, Technical Consultant
+        location: Jakarta, Indonesia
+        start_date: 2007-01
+        end_date: 2008-02
+
+    Education:
+      - institution: IPB University, School of Business
+        area: Management and Business
+        degree: Doctor
+        location: Bogor, Indonesia
+        start_date: 2018
+        end_date: 2024
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Dissertation: Mobile Banking Adoption Strategy Model in the Indonesian Digital Banking Industry."
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+      - institution: Cambridge Judge Business School
+        area: Emerging Banking Leaders Program
+        degree: Executive
+        location: Cambridge, United Kingdom
+        start_date: 2018
+        end_date: 2018
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+      - institution: Universitas Pelita Harapan
+        area: Business Law
+        degree: M.H.
+        location: Tangerang, Indonesia
+        start_date: 2016
+        end_date: 2018
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - institution: Prasetiya Mulya University
+        area: Business Administration (Finance)
+        degree: MBA
+        location: Jakarta, Indonesia
+        start_date: 2009
+        end_date: 2011
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - One of the 5 Most Outstanding Students (2011); Dean's List.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - institution: BINUS University
+        area: Information Technology
+        degree: S.Kom
+        location: Jakarta, Indonesia
+        start_date: 2002
+        end_date: 2006
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+    Honors:
+      - bullet: CIMB Emerald Award 2017, best middle manager in ASEAN from Indonesia, CIMB Bank Malaysia.
+      - bullet: Nominee, Best Teaching and Best Lecturer Award, BINUS University (2018, 2019, 2020).
+      - bullet: Microsoft Master Trainer (2019), Microsoft Indonesia and BINUS University.
+      - bullet: One of the 5 Most Outstanding Students, Prasetiya Mulya University (2011).
+
+    Certifications:
+      - bullet: Project Management Professional (PMP).
+      - bullet: Certified Scrum Product Owner (CSPO).
+      - bullet: Certified ScrumMaster (CSM), 2018.
+      - bullet: Certified IT Architect Foundation (CITA-F), 2016.
+      - bullet: Certified Lecturer (Serdos), 2019.
+      - bullet: Indonesia Certificate in Banking Risk and Regulation (BSMR), Level 3.
+
+    Teaching:
+      - label: BINUS University
+        details: International Business; International Political Economy; Strategic Alliance Management; Corporate Strategy in International Business; Digital Strategy; E-business in International Business; Law in International Business; Cross Culture Management; Business Communication; Microeconomics; Managerial Economics; Research Methods for International Business.
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: The AHP approach for mobile banking adoption strategy model in the Indonesian digital banking industry
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - "*Toto Edrinal Sebayang*"
+          - Dedi Budiman Hakim
+          - Toni Bakhtiar
+          - Dikky Indrawan
+        journal: Procedia Computer Science, 284, 937–948
+        date: 2026
+        doi: 10.1016/j.procs.2026.07.080
+        url: https://doi.org/10.1016/j.procs.2026.07.080
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: The Investigation of Preference Attributes of Indonesian Mobile Banking Users to Develop a Strategy for Mobile Banking Adoption
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - "*Toto Edrinal Sebayang*"
+          - Dedi Budiman Hakim
+          - Toni Bakhtiar
+          - Dikky Indrawan
+        journal: Journal of Risk and Financial Management, 17(3), 109
+        date: 2024-03
+        doi: 10.3390/jrfm17030109
+        url: https://doi.org/10.3390/jrfm17030109
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: What Accelerates the Choice of Mobile Banking for Digital Banks in Indonesia?
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - "*Toto Edrinal Sebayang*"
+          - Dedi Budiman Hakim
+          - Toni Bakhtiar
+          - Dikky Indrawan
+        journal: Journal of Risk and Financial Management, 17(1), 6
+        date: 2023-12
+        doi: 10.3390/jrfm17010006
+        url: https://doi.org/10.3390/jrfm17010006
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - title: The Role of Perceived Ease of Use and Perceived Risk Towards E-Commerce PayLater Adoption in Indonesia
+        authors:
+          - "*Toto Edrinal Sebayang*"
+          - Alvin Nicholaus Sheldon
+          - Budy Rezky Hendryanto
+        journal: Studies and Scientific Researches. Economics Edition, 38
+        date: 2023-12
+        doi: 10.29358/sceco.v0i38.561
+        url: https://doi.org/10.29358/sceco.v0i38.561

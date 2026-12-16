@@ -2,64 +2,77 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research projects by theme, with collaborators and years. Full citations are on the publications page.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+<style>
+  .project-list h2 { margin-top: 2rem; }
+  .project-list p { margin-bottom: 1.2rem; }
+  .project-meta { color: var(--global-text-color-light); font-size: 0.9rem; }
+</style>
 
-{% else %}
+<div class="project-list" markdown="1">
 
-<!-- Display projects without categories -->
+## Digital banking and fintech adoption
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+**[Mobile Banking Adoption Strategy Model for the Indonesian Digital Banking Industry](/projects/mobile-banking-adoption/)**<br>
+<span class="project-meta">IPB University (doctoral research) · Dedi Budiman Hakim · Toni Bakhtiar · Dikky Indrawan</span><br>
+<span class="project-meta">2018–2024</span>
 
-  <!-- Generate cards for each project -->
+**[Generation Z and Digital Banks](/projects/gen-z-digital-banks/)**<br>
+<span class="project-meta">Naufal Prabowo · Mohammad Reihan Alhamdi</span><br>
+<span class="project-meta">2025</span>
 
-{% if page.horizontal %}
+**[PayLater Adoption in Indonesian E-Commerce](https://doi.org/10.29358/sceco.v0i38.561)**<br>
+<span class="project-meta">Alvin Nicholaus Sheldon · Budy Rezky Hendryanto</span><br>
+<span class="project-meta">2023</span>
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
+**Continuance Intention for the LinkAja E-Wallet (UTAUT2)**<br>
+<span class="project-meta">Muhammad Idham Sofyan · Ghea Aprilly Kuninggar Pramesti · Kemala Tri Estiningtiyas</span><br>
+<span class="project-meta">2022</span>
+
+## Digital commerce and small business
+
+**[Co-Branding Strategies for Global Market Penetration](https://doi.org/10.1109/ICISS71466.2026.11715347)**<br>
+<span class="project-meta">Vianka Aprillia · Wilda Fransisca</span><br>
+<span class="project-meta">2026</span>
+
+**[Streamer Performance and Impulse Buying in Indonesian Live Commerce](https://doi.org/10.1109/ICISS71466.2026.11715275)**<br>
+<span class="project-meta">Grace</span><br>
+<span class="project-meta">2026</span>
+
+**[AI Adoption in Digital Marketing for Micro-Scale MSMEs](https://doi.org/10.1109/ICISS66954.2025.11389662)**<br>
+<span class="project-meta">Christian David Cahya · James Valentino Wijaya</span><br>
+<span class="project-meta">2025</span>
+
+## Coffee, supply chains and logistics
+
+**[Blockchain for Coffee Shop Supply Chains in Indonesia](https://doi.org/10.5220/0011245800003376)**<br>
+<span class="project-meta">Dony Saputra · Didiet Gharnaditya · Eufedia Budiman · William Ferardi</span><br>
+<span class="project-meta">2021</span>
+
+**Vendor Efficiency in Indonesian Logistics Service Providers**<br>
+<span class="project-meta">Indra Adiputra · Dony Saputra · Praditta Syifa Desvi</span><br>
+<span class="project-meta">2020</span>
+
+**[Coffee Export Dynamics in Indonesia](https://doi.org/10.26740/bisma.v11n1.p67-76)**<br>
+<span class="project-meta">Muhammad Idham Sofyan · Viani Khairunnisa Syafni</span><br>
+<span class="project-meta">2018</span>
+
+**Franchise System Design for Indonesian Coffee Shops**<br>
+<span class="project-meta">Dony Saputra · Clara Haw</span><br>
+<span class="project-meta">2018</span>
+
+## Teaching materials
+
+**Introduction to Business: Textbook (Buku Ajar Pengantar Bisnis)**<br>
+<span class="project-meta">Sonpedia · Rusdin Tahir · Dalizanolo Hulu · Dian Safitri Pantja Koesoemasari and co-authors</span><br>
+<span class="project-meta">2023</span>
+
+**Human Resource Management: Textbook (Buku Ajar Manajemen Sumber Daya Manusia)**<br>
+<span class="project-meta">Prihatina Jati · Kunto Atmojo and co-authors</span><br>
+<span class="project-meta">2023</span>
+
 </div>

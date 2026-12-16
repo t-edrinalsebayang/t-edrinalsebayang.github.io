@@ -18,7 +18,7 @@ nav_order: 3
 ## Digital banking and fintech adoption
 
 **[Mobile Banking Adoption Strategy Model for the Indonesian Digital Banking Industry](/projects/mobile-banking-adoption/)**<br>
-<span class="project-meta">IPB University (doctoral research) · Dedi Budiman Hakim · Toni Bakhtiar · Dikky Indrawan</span><br>
+<span class="project-meta">IPB University · Dedi Budiman Hakim · Toni Bakhtiar · Dikky Indrawan</span><br>
 <span class="project-meta">2018–2024</span>
 
 **[Generation Z and Digital Banks](/projects/gen-z-digital-banks/)**<br>

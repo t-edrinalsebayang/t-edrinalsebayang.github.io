@@ -65,6 +65,12 @@ nav_order: 3
 <span class="project-meta">Dony Saputra · Clara Haw</span><br>
 <span class="project-meta">2018</span>
 
+## Data engineering and data science
+
+**[Delay Radar: Flight Delay Pipeline for Jakarta and Bali Departures](/projects/delay-radar/)**<br>
+<span class="project-meta">Python · ClickHouse · dbt · Airflow · Aviationstack API · [code on GitHub](https://github.com/t-edrinalsebayang/delay-radar)</span><br>
+<span class="project-meta">2026</span>
+
 ## Teaching materials
 
 **Introduction to Business: Textbook (Buku Ajar Pengantar Bisnis)**<br>

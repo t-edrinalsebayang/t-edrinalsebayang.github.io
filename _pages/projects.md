@@ -29,7 +29,7 @@ nav_order: 3
 <span class="project-meta">Alvin Nicholaus Sheldon · Budy Rezky Hendryanto</span><br>
 <span class="project-meta">2023</span>
 
-**Continuance Intention for the LinkAja E-Wallet (UTAUT2)**<br>
+**[Continuance Intention for the LinkAja E-Wallet (UTAUT2)](https://doi.org/10.29358/sceco.v0i38.561)**<br>
 <span class="project-meta">Muhammad Idham Sofyan · Ghea Aprilly Kuninggar Pramesti · Kemala Tri Estiningtiyas</span><br>
 <span class="project-meta">2022</span>
 
@@ -53,7 +53,7 @@ nav_order: 3
 <span class="project-meta">Dony Saputra · Didiet Gharnaditya · Eufedia Budiman · William Ferardi</span><br>
 <span class="project-meta">2021</span>
 
-**Vendor Efficiency in Indonesian Logistics Service Providers**<br>
+**[Vendor Efficiency in Indonesian Logistics Service Providers](https://www.ijicc.net/images/vol11iss12/111233_Adiputra_2020_E_R.pdf)**<br>
 <span class="project-meta">Indra Adiputra · Dony Saputra · Praditta Syifa Desvi</span><br>
 <span class="project-meta">2020</span>
 
@@ -61,7 +61,7 @@ nav_order: 3
 <span class="project-meta">Muhammad Idham Sofyan · Viani Khairunnisa Syafni</span><br>
 <span class="project-meta">2018</span>
 
-**Franchise System Design for Indonesian Coffee Shops**<br>
+**[Franchise System Design for Indonesian Coffee Shops](https://www.sciencepubco.com/index.php/IJET/article/view/17537)**<br>
 <span class="project-meta">Dony Saputra · Clara Haw</span><br>
 <span class="project-meta">2018</span>
 

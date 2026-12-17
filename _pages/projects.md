@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Projects
-permalink: /projects/
+permalink: /Projects/
 description: Research projects by theme, with collaborators and years. Full citations are on the publications page.
 nav: true
 nav_order: 3

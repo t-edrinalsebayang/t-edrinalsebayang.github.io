@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Research projects by theme, with collaborators and years. Full citations are on the publications page.
 nav: true

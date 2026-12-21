@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Project Manager, <a href='https://www.bi.go.id/en/'>Bank Indonesia</a> · Research Fellow, <a href='https://www.monash.edu/indonesia/'>Monash Data and Democracy Research Hub</a>. Jakarta, Indonesia.
+subtitle: Project Manager, <a href='https://www.bi.go.id/en/'>Bank Indonesia</a> · Data &amp; Democracy Fellow, <a href='https://www.monash.edu/indonesia/our-research/data-democracy-research-hub'>Monash University, Indonesia</a>. Jakarta, Indonesia.
 
 profile:
   align: right

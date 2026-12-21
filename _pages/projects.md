@@ -25,7 +25,7 @@ nav_order: 3
 <span class="project-meta">Naufal Prabowo · Mohammad Reihan Alhamdi</span><br>
 <span class="project-meta">2025</span>
 
-**[PayLater Adoption in Indonesian E-Commerce](https://doi.org/10.29358/sceco.v0i38.561)**<br>
+**[PayLater Adoption in Indonesian E-Commerce](https://ideas.repec.org/a/bac/fsecub/23-38-05.html)**<br>
 <span class="project-meta">Alvin Nicholaus Sheldon · Budy Rezky Hendryanto</span><br>
 <span class="project-meta">2023</span>
 

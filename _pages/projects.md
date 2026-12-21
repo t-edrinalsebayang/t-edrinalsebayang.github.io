@@ -29,7 +29,7 @@ nav_order: 3
 <span class="project-meta">Alvin Nicholaus Sheldon · Budy Rezky Hendryanto</span><br>
 <span class="project-meta">2023</span>
 
-**[Continuance Intention for the LinkAja E-Wallet (UTAUT2)](https://doi.org/10.29358/sceco.v0i38.561)**<br>
+**[Continuance Intention for the LinkAja E-Wallet (UTAUT2)](https://www.journalppw.com/index.php/jpsp/article/view/1369)**<br>
 <span class="project-meta">Muhammad Idham Sofyan · Ghea Aprilly Kuninggar Pramesti · Kemala Tri Estiningtiyas</span><br>
 <span class="project-meta">2022</span>
 

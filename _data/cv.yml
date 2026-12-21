@@ -29,17 +29,13 @@ cv:
         start_date: 2022-01
         end_date: 2023-03
 
-      - company: PT Bank National Nobu Tbk
+      - company: PT Bank Nationalnobu Tbk (Nobu Bank)
         position: IT Operations and Quality Assurance Head
         location: Jakarta, Indonesia
-        start_date: 2021-05
-        end_date: 2021-09
-
-      - company: PT Bank National Nobu Tbk
-        position: IT Quality Assurance Head
-        location: Jakarta, Indonesia
         start_date: 2020-08
-        end_date: 2021-05
+        end_date: 2021-09
+        highlights:
+          - IT Quality Assurance Head (Aug 2020 – May 2021), then IT Operations and Quality Assurance Head (May – Sep 2021).
 
       - company: PT Bank CIMB Niaga Tbk
         position: Assistant Vice President, Digital Banking Test Management Head
@@ -53,8 +49,7 @@ cv:
       - company: PT Bank CIMB Niaga Tbk
         position: Manager / Senior Manager, IT Development Project Manager
         location: Jakarta, Indonesia
-        start_date: 2014-04
-        end_date: 2014-12
+        date: 2014
 
       - company: PT Bank CIMB Niaga Tbk
         position: Assistant Manager / Senior Assistant Manager, IT System Analyst
@@ -83,8 +78,7 @@ cv:
         area: Emerging Banking Leaders Program
         degree: Executive Education
         location: Cambridge, United Kingdom
-        start_date: 2018
-        end_date: 2018
+        date: 2018
 
       - institution: Universitas Pelita Harapan
         area: Business Law
@@ -100,8 +94,8 @@ cv:
         start_date: 2009
         end_date: 2011
         highlights:
-          -  Most Outstanding Students (2011)
-          -  Awarded Deans List
+          - Most Outstanding Students (2011)
+          - Dean's List
 
       - institution: BINUS University
         area: Information Technology
@@ -119,9 +113,9 @@ cv:
     Certifications:
       - bullet: Project Management Professional (PMP), 2021
       - bullet: Certified Scrum Product Owner (CSPO), 2019
-      - bullet: Certified ScrumMaster (CSM), 2018.
-      - bullet: Certified IT Architect Foundation (CITA-F), 2016.
-      - bullet: Certified Lecturer, 2019.
+      - bullet: Certified ScrumMaster (CSM), 2018
+      - bullet: Certified IT Architect Foundation (CITA-F), 2016
+      - bullet: Certified Lecturer, 2019
       - bullet: Indonesia Certificate in Banking Risk and Regulation (BSMR), Level 3.
 
     Publications:

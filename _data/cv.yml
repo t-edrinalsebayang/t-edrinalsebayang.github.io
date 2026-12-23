@@ -33,9 +33,9 @@ cv:
         position: IT Operations and Quality Assurance Head
         location: Jakarta, Indonesia
         start_date: 2020-08
-        end_date: 2021-09
+        end_date: 2021-10
         highlights:
-          - IT Quality Assurance Head (Aug 2020 – May 2021), then IT Operations and Quality Assurance Head (May – Sep 2021).
+          - IT Quality Assurance Head (Aug 2020 – Apr 2021), then IT Operations and Quality Assurance Head (May – Oct 2021).
 
       - company: PT Bank CIMB Niaga Tbk
         position: Assistant Vice President, Digital Banking Test Management Head
@@ -56,6 +56,12 @@ cv:
         location: Jakarta, Indonesia
         start_date: 2009-03
         end_date: 2013-04
+
+      - company: PT Bank Lippo Tbk
+        position: Senior Officer, IT Application Developer
+        location: Karawaci, Tangerang, Indonesia
+        start_date: 2008-02
+        end_date: 2008-11
 
       - company: PT United Technologies
         position: Management Trainee, Technical Consultant
@@ -111,6 +117,8 @@ cv:
 
     Honors:
       - bullet: CIMB Emerald Award 2017, Best middle manager in ASEAN from Indonesia, CIMB Bank Malaysia.
+      - bullet: Best Presenter, 5th International Conference on Intelligent Cybernetics Technology & Applications (ICICyTA 2025).
+      - bullet: Best of the Best Presenter, 3rd National Conference on Banking and Finance (NCBF 2023).
       - bullet: Nominee, Best Teaching and Best Lecturer Award, BINUS University (2018, 2019, 2020).
       - bullet: Microsoft Master Trainer (2019), Microsoft Indonesia and BINUS University.
       - bullet: 5 Most Outstanding Students, Prasetiya Mulya University (2011).

@@ -73,8 +73,8 @@ nav_order: 3
 
 ## Teaching materials
 
-**Introduction to Business: Textbook (Buku Ajar Pengantar Bisnis)**<br>
-<span class="project-meta">Sonpedia · Rusdin Tahir · Dalizanolo Hulu · Dian Safitri Pantja Koesoemasari and co-authors</span><br>
+**[Introduction to Business: Textbook (Buku Ajar Pengantar Bisnis)](https://books.google.com/books?id=sBTTEAAAQBAJ)**<br>
+<span class="project-meta">Sonpedia Publishing Indonesia · Dalizanolo Hulu, Rusdin Tahir, Toto Edrinal Sebayang and co-authors · ISBN 978-623-8345-58-8</span><br>
 <span class="project-meta">2023</span>
 
 **Human Resource Management: Textbook (Buku Ajar Manajemen Sumber Daya Manusia)**<br>

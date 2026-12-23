@@ -38,12 +38,15 @@ cv:
           - IT Quality Assurance Head (Aug 2020 – Apr 2021), then IT Operations and Quality Assurance Head (May – Oct 2021).
 
       - company: PT Bank CIMB Niaga Tbk
-        position: Assistant Vice President, Digital Banking Test Management Head
+        position: Digital Banking QA Division Head (AVP)
         location: Jakarta, Indonesia
         start_date: 2014-12
         end_date: 2020-02
         highlights:
-          - Winner, CIMB Emerald Award 2017 (Indonesia's best middle manager in ASEAN, CIMB Bank Malaysia).
+          - Acting Test Management Division Head (Dec 2014 – Jun 2015), Test Management Division Head (Jul 2015 – Apr 2016), then Digital Banking QA Division Head (Apr 2016 – Feb 2020).
+          - Built the bank-wide testing division from scratch; led testing for internet and mobile banking, e-channels, core banking and regulatory reporting.
+          - Member of the Change Control Review Board.
+          - Winner, CIMB Emerging Banking Leaders (Emerald) Award 2017 (Indonesia's best middle manager in ASEAN, CIMB Bank Malaysia).
           - IT trainer at CIMB IT Academy on the system development life cycle and quality assurance.
 
       - company: PT Bank CIMB Niaga Tbk
@@ -116,7 +119,7 @@ cv:
       - bullet: "Speaker, MuSe (Meet up, Share and Engage), Monash University, Indonesia, September 2026. Talk: Leadership and Project Management in the VUCA Era."
 
     Honors:
-      - bullet: CIMB Emerald Award 2017, Best middle manager in ASEAN from Indonesia, CIMB Bank Malaysia.
+      - bullet: CIMB Emerging Banking Leaders (Emerald) Award 2017, best middle manager in ASEAN from Indonesia, CIMB Bank Malaysia.
       - bullet: Best Presenter, 5th International Conference on Intelligent Cybernetics Technology & Applications (ICICyTA 2025).
       - bullet: Best of the Best Presenter, 3rd National Conference on Banking and Finance (NCBF 2023).
       - bullet: Nominee, Best Teaching and Best Lecturer Award, BINUS University (2018, 2019, 2020).
@@ -130,6 +133,9 @@ cv:
       - bullet: Certified IT Architect Foundation (CITA-F), 2016
       - bullet: Certified Lecturer, 2019
       - bullet: Indonesia Certificate in Banking Risk and Regulation (BSMR), Level 3.
+
+    Languages:
+      - bullet: Indonesian (native), English (bilingual), German (bilingual)
 
     Publications:
       - title: The AHP approach for mobile banking adoption strategy model in the Indonesian digital banking industry

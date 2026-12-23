@@ -22,6 +22,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
 <style>
   .profile { width: 45%; float: none !important; margin: 0 auto 1rem; }
   @media (min-width: 576px) {
@@ -33,8 +34,8 @@ Dr. Toto Edrinal Sebayang,MBA,MH,PMP,CSM,CSPO is an Indonesian banking professio
 
 His core research fields include strategic management, knowledge management, innovation, and technology adoption within the financial sector. His research looks at how people in Indonesia adopt digital financial services: mobile banking and digital banks, e-wallets and PayLater, and the strategies banks can use to drive adoption. His work combines structural equation modeling (PLS-SEM) with multi-criteria decision methods such as the Analytic Hierarchy Process (AHP). He recently co-authored conference papers that cover AI in MSME digital marketing, live commerce and co-branding.
 
-He built his 16 years industry experience handling application development and project management across institutions such as the Monetary Authority in Indonesia (Bank Indonesia), Bank Lippo, Bank CIMB Niaga, Bank National Nobu, and Yokke! a subsidiary of Bank Mandiri. He held IT development, system analysis and project management roles at Lippo Bank and CIMB Niaga, where he was Assistant Vice President and Digital Banking Test Management Head. He then led IT quality assurance and operations at Bank National Nobu, and was a Senior Project Manager at Yokke! (PT Mitra Transaksi Indonesia), a fintech subsidiary of Bank Mandiri.
+He built his 16 years industry experience handling application development and project management across institutions such as the Monetary Authority in Indonesia (Bank Indonesia), Bank Lippo, Bank CIMB Niaga, Bank National Nobu, and Yokke! a subsidiary of Bank Mandiri. He held IT development, system analysis and project management roles at Lippo Bank and CIMB Niaga, where he was Digital Banking QA Division Head (AVP). He then led IT quality assurance and operations at Bank National Nobu, and was a Senior Project Manager at Yokke! (PT Mitra Transaksi Indonesia), a fintech subsidiary of Bank Mandiri.
 
 He holds a Doctor of Management and Business from the School of Business at IPB University, with his dissertation on a mobile banking adoption strategy model for the Indonesian digital banking industry. He also holds a master's degree in business law from Pelita Harapan University, an MBA in finance from Prasetiya Mulya University and a computer science degree from BINUS University. In 2018, he joined the Emerging Banking Leaders Program at Cambridge Judge Business School in the UK.
 
-He received the 2017 CIMB Emerald Award from CIMB Bank Malaysia, recognizing him as Indonesia's best middle manager in ASEAN, and was nominated for BINUS University's Best Teaching and Best Lecturer awards in 2018, 2019 and 2020.
+He received the CIMB Emerging Banking Leaders (Emerald) Award 2017 from CIMB Bank Malaysia, recognizing him as Indonesia's best middle manager in ASEAN, and was nominated for BINUS University's Best Teaching and Best Lecturer awards in 2018, 2019 and 2020.
